@@ -1,1 +1,66 @@
-
+{
+   "name": "Robô do Pires no Leite",
+   "on": {
+     "schedule": [
+       {
+         "cron": "23 4 * * 1"
+       }
+     ],
+     "workflow_dispatch": null,
+     "push": {
+       "branches": [
+         "main"
+       ]
+     }
+   },
+   "permissions": {
+     "contents": "write",
+     "pages": "write",
+     "id-token": "write"
+   },
+   "concurrency": {
+     "group": "robo-pires",
+     "cancel-in-progress": false
+   },
+   "jobs": {
+     "robo": {
+       "runs-on": "ubuntu-latest",
+       "environment": {
+         "name": "github-pages",
+         "url": "${{ steps.deploy.outputs.page_url }}"
+       },
+       "steps": [
+         {
+           "uses": "actions/checkout@v4"
+         },
+         {
+           "uses": "actions/setup-python@v5",
+           "with": {
+             "python-version": "3.12"
+           }
+         },
+         {
+           "name": "Receitas novas da Bimby",
+           "run": "python robo_receitas.py || echo \"o robô não conseguiu esta semana; a app continua com as receitas que já tem\""
+         },
+         {
+           "name": "Guardar alterações",
+           "run": "git config user.name \"robo-pires\"\ngit config user.email \"robo-pires@users.noreply.github.com\"\ngit add receitas-auto.json\nif git diff --cached --quiet; then echo \"nada para guardar\"; exit 0; fi\ngit commit -m \"Robô: receitas novas\"\nfor i in 1 2 3 4 5; do\n  git pull --rebase -X theirs origin main && git push && exit 0\n  echo \"tentativa $i falhou\"; sleep 10\ndone\n"
+         },
+         {
+           "uses": "actions/configure-pages@v5"
+         },
+         {
+           "uses": "actions/upload-pages-artifact@v3",
+           "with": {
+             "path": "."
+           }
+         },
+         {
+           "id": "deploy",
+           "uses": "actions/deploy-pages@v4"
+         }
+       ]
+     }
+   }
+ }
