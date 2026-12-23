@@ -1,1 +1,1229 @@
-{"semana": null, "receitas": [], "vistos": [], "fila": []}
+{
+ "semana": "2026-S52",
+ "receitas": [
+  {
+   "id": "r617594",
+   "t": "Lasanha de curgete low carb",
+   "cat": "vaca",
+   "doses": 2,
+   "ing": [
+    [
+     500.0,
+     "g",
+     "curgete",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "Sal",
+     "X"
+    ],
+    [
+     60.0,
+     "g",
+     "queijo mozarela fresco light",
+     "D"
+    ],
+    [
+     3.0,
+     "un",
+     "talos de salsa",
+     "L"
+    ],
+    [
+     70.0,
+     "g",
+     "cenoura",
+     "L"
+    ],
+    [
+     60.0,
+     "g",
+     "cebola",
+     "L"
+    ],
+    [
+     125.0,
+     "g",
+     "carne de vaca picada",
+     "T"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     400.0,
+     "g",
+     "tomate em pedaços",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "manjericão seco",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "orégãos",
+     "X"
+    ],
+    [
+     20.0,
+     "g",
+     "concentrado de tomate",
+     "M"
+    ],
+    [
+     0,
+     "qb",
+     "pimenta-de-caiena em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "goma de alfarroba",
+     "L"
+    ],
+    [
+     200.0,
+     "g",
+     "requeijão",
+     "D"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23",
+   "acomp": [
+    [
+     250,
+     "g",
+     "arroz agulha",
+     "M"
+    ]
+   ]
+  },
+  {
+   "id": "r772081",
+   "t": "Esparguete Sichuan",
+   "cat": "aves",
+   "doses": 2,
+   "ing": [
+    [
+     40.0,
+     "g",
+     "cebolo (spring onion)",
+     "L"
+    ],
+    [
+     15.0,
+     "g",
+     "gengibre fresco",
+     "L"
+    ],
+    [
+     1.5,
+     "dente",
+     "alho",
+     "L"
+    ],
+    [
+     60.0,
+     "g",
+     "cenoura",
+     "L"
+    ],
+    [
+     50.0,
+     "g",
+     "talo de aipo",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     200.0,
+     "g",
+     "carne de vaca picada",
+     "T"
+    ],
+    [
+     0.5,
+     "un",
+     "- 1 c. chá de pimenta-de-sichuan",
+     "L"
+    ],
+    [
+     400.0,
+     "g",
+     "tomate em lata",
+     "M"
+    ],
+    [
+     0.5,
+     "un",
+     "- ¾ c. chá de caldo de galinha caseiro",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "óleo de pimenta chinesa",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "açúcar amarelo",
+     "X"
+    ],
+    [
+     20.0,
+     "g",
+     "pasta de sésamo (tahini)",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "pimenta",
+     "X"
+    ],
+    [
+     160.0,
+     "g",
+     "esparguete",
+     "M"
+    ],
+    [
+     0,
+     "qb",
+     "bicarbonato de sódio",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "molho de soja light",
+     "X"
+    ],
+    [
+     15.0,
+     "g",
+     "vinho de arroz Shaoxing",
+     "M"
+    ],
+    [
+     0.0,
+     "qb",
+     "Cebolo (spring onion)",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "Óleo de sésamo, tostado",
+     "X"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23"
+  },
+  {
+   "id": "r916571",
+   "t": "Esparguete de açafrão com peixe",
+   "cat": "peixe",
+   "doses": 6,
+   "ing": [
+    [
+     100.0,
+     "g",
+     "cebola",
+     "L"
+    ],
+    [
+     50.0,
+     "g",
+     "alho-francês",
+     "L"
+    ],
+    [
+     1.0,
+     "un",
+     "½ c. chá de açafrão-da-índia",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     500.0,
+     "g",
+     "filetes de pescada",
+     "P"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "pimenta",
+     "X"
+    ],
+    [
+     350.0,
+     "g",
+     "esparguete",
+     "M"
+    ],
+    [
+     120.0,
+     "g",
+     "iogurte natural",
+     "D"
+    ],
+    [
+     10.0,
+     "g",
+     "coentros",
+     "L"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23"
+  },
+  {
+   "id": "r901787",
+   "t": "Tiras de vaca e espargos salteados",
+   "cat": "vaca",
+   "doses": 2,
+   "ing": [
+    [
+     2.0,
+     "un",
+     "pés de salsa",
+     "L"
+    ],
+    [
+     50.0,
+     "g",
+     "cebola",
+     "L"
+    ],
+    [
+     20.0,
+     "g",
+     "manteiga",
+     "D"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     500.0,
+     "g",
+     "espargos",
+     "L"
+    ],
+    [
+     1.0,
+     "dente",
+     "alho",
+     "L"
+    ],
+    [
+     300.0,
+     "g",
+     "carne de vaca em tiras",
+     "T"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     0.0,
+     "qb",
+     "Sementes de sésamo",
+     "L"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23",
+   "acomp": [
+    [
+     250,
+     "g",
+     "arroz agulha",
+     "M"
+    ]
+   ]
+  },
+  {
+   "id": "r750690",
+   "t": "Salmão ao vapor com arroz negro da Sena",
+   "cat": "peixe",
+   "doses": 4,
+   "ing": [
+    [
+     240.0,
+     "g",
+     "edamame congelado",
+     "C"
+    ],
+    [
+     4.0,
+     "un",
+     "postas de salmão selvagem",
+     "P"
+    ],
+    [
+     4.0,
+     "un",
+     "rodelas de limão",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "pimenta",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "cominhos",
+     "X"
+    ],
+    [
+     500.0,
+     "g",
+     "brócolos",
+     "L"
+    ],
+    [
+     300.0,
+     "g",
+     "arroz preto",
+     "M"
+    ],
+    [
+     1.0,
+     "un",
+     "manga",
+     "L"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23"
+  },
+  {
+   "id": "r50344",
+   "t": "Bifes de peru recheados e arroz a vapor",
+   "cat": "aves",
+   "doses": 5,
+   "ing": [
+    [
+     5.0,
+     "un",
+     "bifes de peru",
+     "T"
+    ],
+    [
+     0,
+     "qb",
+     "pimenta",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "alho em pó",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "orégãos",
+     "X"
+    ],
+    [
+     1.0,
+     "un",
+     "maçã",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "canela em pó",
+     "X"
+    ],
+    [
+     15.0,
+     "g",
+     "sultanas douradas",
+     "P"
+    ],
+    [
+     15.0,
+     "g",
+     "passas de uva",
+     "L"
+    ],
+    [
+     15.0,
+     "g",
+     "amêndoa s/ pele",
+     "M"
+    ],
+    [
+     50.0,
+     "g",
+     "bacon",
+     "T"
+    ],
+    [
+     10.0,
+     "g",
+     "vinho do Porto",
+     "M"
+    ],
+    [
+     150.0,
+     "g",
+     "cebola",
+     "L"
+    ],
+    [
+     1.0,
+     "dente",
+     "alho",
+     "L"
+    ],
+    [
+     100.0,
+     "g",
+     "cenoura",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     400.0,
+     "g",
+     "tomate em pedaços",
+     "L"
+    ],
+    [
+     5.0,
+     "un",
+     "fatias de queijo flamengo",
+     "D"
+    ],
+    [
+     200.0,
+     "g",
+     "arroz agulha",
+     "M"
+    ],
+    [
+     50.0,
+     "g",
+     "ervilhas descongeladas",
+     "C"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     100.0,
+     "g",
+     "vinho branco",
+     "M"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23"
+  },
+  {
+   "id": "r912323",
+   "t": "Frango com arroz de açafrão e legumes a vapor",
+   "cat": "aves",
+   "doses": 6,
+   "ing": [
+    [
+     1.0,
+     "un",
+     "frango",
+     "T"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "mistura italiana de ervas secas",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "Pimenta",
+     "X"
+    ],
+    [
+     30.0,
+     "g",
+     "queijo parmesão",
+     "D"
+    ],
+    [
+     0,
+     "qb",
+     "caldo de galinha caseiro",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "açafrão",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     200.0,
+     "g",
+     "arroz basmati",
+     "M"
+    ],
+    [
+     300.0,
+     "g",
+     "cenoura",
+     "L"
+    ],
+    [
+     300.0,
+     "g",
+     "brócolos, só os raminhos",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "manteiga",
+     "D"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23"
+  },
+  {
+   "id": "r808442",
+   "t": "Aveia no forno com chocolate negro e frutos vermelhos",
+   "cat": "peixe",
+   "doses": 4,
+   "ing": [
+    [
+     30.0,
+     "g",
+     "chocolate para culinária",
+     "P"
+    ],
+    [
+     100.0,
+     "g",
+     "flocos de aveia",
+     "L"
+    ],
+    [
+     1.0,
+     "un",
+     "banana",
+     "L"
+    ],
+    [
+     2.0,
+     "un",
+     "ovos",
+     "D"
+    ],
+    [
+     25.0,
+     "g",
+     "xarope de ácer",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "extrato de baunilha",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "canela em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "fermento em pó p/ bolos",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     10.0,
+     "un",
+     "nozes pecan",
+     "M"
+    ],
+    [
+     20.0,
+     "un",
+     "mirtilos",
+     "L"
+    ],
+    [
+     10.0,
+     "un",
+     "framboesas",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "açúcar em pó",
+     "X"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23",
+   "acomp": [
+    [
+     250,
+     "g",
+     "arroz agulha",
+     "M"
+    ]
+   ]
+  },
+  {
+   "id": "r826334",
+   "t": "Frango Tikka Masala com massa",
+   "cat": "aves",
+   "doses": 4,
+   "ing": [
+    [
+     500.0,
+     "g",
+     "peito de frango s/ pele",
+     "T"
+    ],
+    [
+     0,
+     "qb",
+     "paprika",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "garam masala",
+     "L"
+    ],
+    [
+     0.5,
+     "un",
+     "limão",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "alho em pó",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "gengibre em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "coentros",
+     "L"
+    ],
+    [
+     140.0,
+     "g",
+     "iogurte",
+     "D"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     120.0,
+     "g",
+     "cebola",
+     "L"
+    ],
+    [
+     2.0,
+     "dente",
+     "alho",
+     "L"
+    ],
+    [
+     2.0,
+     "un",
+     "vagens de cardamomo",
+     "L"
+    ],
+    [
+     300.0,
+     "g",
+     "tomate",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "canela em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "garam masala",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "paprika",
+     "X"
+    ],
+    [
+     250.0,
+     "g",
+     "natas",
+     "D"
+    ],
+    [
+     0,
+     "qb",
+     "amêndoa",
+     "M"
+    ],
+    [
+     0,
+     "qb",
+     "açúcar",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "sal",
+     "X"
+    ],
+    [
+     0.5,
+     "un",
+     "limão",
+     "L"
+    ],
+    [
+     300.0,
+     "g",
+     "massa tipo tagliatelle em ninhos",
+     "M"
+    ],
+    [
+     4.0,
+     "un",
+     "pés de coentros",
+     "L"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23"
+  },
+  {
+   "id": "r35032",
+   "t": "Frango marroquino",
+   "cat": "aves",
+   "doses": 6,
+   "ing": [
+    [
+     200.0,
+     "g",
+     "cebola",
+     "L"
+    ],
+    [
+     2.0,
+     "dente",
+     "alho",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "azeite",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "salsa seca",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "canela em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "cominhos em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "gengibre em pó",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "paprika",
+     "X"
+    ],
+    [
+     0,
+     "qb",
+     "açafrão-da-índia",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "sementes de coentros",
+     "L"
+    ],
+    [
+     1.0,
+     "un",
+     "cravinho",
+     "M"
+    ],
+    [
+     0,
+     "qb",
+     "pimenta",
+     "X"
+    ],
+    [
+     1000.0,
+     "g",
+     "frango",
+     "T"
+    ],
+    [
+     0,
+     "qb",
+     "molho de soja",
+     "X"
+    ],
+    [
+     2.0,
+     "un",
+     "limas",
+     "L"
+    ],
+    [
+     0,
+     "qb",
+     "Sal",
+     "X"
+    ],
+    [
+     0.0,
+     "qb",
+     "Azeitonas pretas",
+     "M"
+    ]
+   ],
+   "auto": true,
+   "adicionada": "2026-12-23",
+   "acomp": [
+    [
+     250,
+     "g",
+     "arroz agulha",
+     "M"
+    ]
+   ]
+  }
+ ],
+ "vistos": [
+  "r140307",
+  "r211068",
+  "r34647",
+  "r348306",
+  "r35032",
+  "r49576",
+  "r50344",
+  "r52158",
+  "r54013",
+  "r546999",
+  "r556870",
+  "r616776",
+  "r617594",
+  "r635223",
+  "r635234",
+  "r65876",
+  "r681458",
+  "r704823",
+  "r706396",
+  "r721459",
+  "r735191",
+  "r73568",
+  "r750690",
+  "r753110",
+  "r75813",
+  "r761928",
+  "r772081",
+  "r774123",
+  "r79815",
+  "r801915",
+  "r808442",
+  "r810171",
+  "r815520",
+  "r816671",
+  "r818940",
+  "r826325",
+  "r826334",
+  "r826868",
+  "r83966",
+  "r901787",
+  "r907937",
+  "r912323",
+  "r914624",
+  "r916571",
+  "r918541",
+  "r93035",
+  "s:r58017"
+ ],
+ "fila": [
+  "r108334",
+  "r562337",
+  "r924518",
+  "r915422",
+  "r617593",
+  "r820671",
+  "r828470",
+  "r901786",
+  "r34025",
+  "r826337",
+  "r774132",
+  "r934342",
+  "r820379",
+  "r73577",
+  "r59979",
+  "r748910",
+  "r73586",
+  "r68910",
+  "r765371",
+  "r75894",
+  "r761315",
+  "r748400",
+  "r658170",
+  "r28356",
+  "r23402",
+  "r218145",
+  "r147086",
+  "r135179",
+  "r801912",
+  "r639312",
+  "r613282",
+  "r595703",
+  "r575869",
+  "r218138",
+  "r111768",
+  "r57193",
+  "r278966",
+  "r353354",
+  "r800629",
+  "r120266",
+  "r823325",
+  "r800630",
+  "r755947",
+  "r70034",
+  "r699133",
+  "r639297",
+  "r586312",
+  "r575870",
+  "r550388",
+  "r698184",
+  "r808156",
+  "r788169",
+  "r135939",
+  "r796840",
+  "r801911",
+  "r286696",
+  "r536473",
+  "r364688",
+  "r552344",
+  "r688187",
+  "r65861",
+  "r491383",
+  "r38994",
+  "r286685",
+  "r218148",
+  "r138292",
+  "r108338",
+  "r218160",
+  "r792964",
+  "r671420",
+  "r177360",
+  "r921497",
+  "r820376",
+  "r99559",
+  "r131732",
+  "r942420",
+  "r821888",
+  "r75833",
+  "r801917",
+  "r60068",
+  "r794842",
+  "r60005",
+  "r764019",
+  "r65881",
+  "r910965",
+  "r65882",
+  "r915426",
+  "r750878",
+  "r823330",
+  "r756824",
+  "r802516",
+  "r908491",
+  "r908275",
+  "r915890",
+  "r748918",
+  "r698185",
+  "r20740",
+  "r915020",
+  "r803524",
+  "r916252",
+  "r794875",
+  "r764691",
+  "r737110",
+  "r668637",
+  "r65877",
+  "r927421",
+  "r50469",
+  "r924293",
+  "r818939",
+  "r756827",
+  "r117820",
+  "r766224",
+  "r801904",
+  "r794874",
+  "r820669",
+  "r923109",
+  "r908263",
+  "r27738",
+  "r595274",
+  "r712753",
+  "r616773",
+  "r729424",
+  "r721457",
+  "r432958",
+  "r37276",
+  "r779159",
+  "r801907",
+  "r796833",
+  "r772087",
+  "r658177",
+  "r536979",
+  "r933098",
+  "r62439",
+  "r238285"
+ ],
+ "atualizado": "2026-12-23"
+}
